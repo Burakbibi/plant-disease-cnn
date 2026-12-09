@@ -1,0 +1,13 @@
+{
+ "experiment": "E2_plantdoc",
+ "label": "Geliştirilmiş CNN + PlantDoc",
+ "img_size": 128,
+ "pv_test": {
+  "accuracy": 0.9809407567364566,
+  "f1_macro": 0.9749755955232883
+ },
+ "pd_test": {
+  "accuracy": 0.45495495495495497,
+  "f1_macro": 0.44347281437236713
+ }
+}

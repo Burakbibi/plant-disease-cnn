@@ -1,0 +1,47 @@
+İndeks: 56883 görüntü ({('pd', 'test'): 236, ('pd', 'train'): 2342, ('pv', 'test'): 10709, ('pv', 'train'): 43596})
+Görüntüler işleniyor:   0%|          | 0/56883 [00:00<?, ?it/s]Görüntüler işleniyor:   0%|          | 1/56883 [00:02<45:07:37,  2.86s/it]Görüntüler işleniyor:   1%|          | 321/56883 [00:03<06:25, 146.82it/s]Görüntüler işleniyor:   1%|          | 423/56883 [00:03<04:56, 190.53it/s]Görüntüler işleniyor:   2%|▏         | 897/56883 [00:03<01:43, 540.49it/s]Görüntüler işleniyor:   3%|▎         | 1622/56883 [00:03<00:45, 1203.26it/s]Görüntüler işleniyor:   4%|▎         | 2031/56883 [00:03<00:39, 1392.14it/s]Görüntüler işleniyor:   6%|▌         | 3418/56883 [00:03<00:17, 3091.73it/s]Görüntüler işleniyor:   7%|▋         | 4100/56883 [00:03<00:15, 3406.01it/s]Görüntüler işleniyor:   8%|▊         | 4802/56883 [00:03<00:12, 4038.17it/s]Görüntüler işleniyor:  10%|▉         | 5437/56883 [00:04<00:11, 4308.09it/s]Görüntüler işleniyor:  11%|█         | 6273/56883 [00:04<00:09, 5068.83it/s]Görüntüler işleniyor:  12%|█▏        | 6921/56883 [00:04<00:10, 4899.12it/s]Görüntüler işleniyor:  13%|█▎        | 7557/56883 [00:04<00:09, 5236.15it/s]Görüntüler işleniyor:  15%|█▍        | 8249/56883 [00:04<00:08, 5652.42it/s]Görüntüler işleniyor:  16%|█▌        | 8970/56883 [00:04<00:07, 6059.61it/s]Görüntüler işleniyor:  17%|█▋        | 9627/56883 [00:04<00:08, 5475.67it/s]Görüntüler işleniyor:  18%|█▊        | 10369/56883 [00:04<00:08, 5747.12it/s]Görüntüler işleniyor:  19%|█▉        | 10977/56883 [00:05<00:07, 5754.91it/s]Görüntüler işleniyor:  21%|██        | 11777/56883 [00:05<00:07, 6165.52it/s]Görüntüler işleniyor:  22%|██▏       | 12544/56883 [00:05<00:06, 6558.52it/s]Görüntüler işleniyor:  23%|██▎       | 13217/56883 [00:05<00:07, 6037.55it/s]Görüntüler işleniyor:  25%|██▍       | 13953/56883 [00:05<00:07, 5869.88it/s]Görüntüler işleniyor:  26%|██▌       | 14554/56883 [00:05<00:08, 5222.05it/s]Görüntüler işleniyor:  27%|██▋       | 15425/56883 [00:05<00:06, 5930.65it/s]Görüntüler işleniyor:  28%|██▊       | 16040/56883 [00:05<00:07, 5641.82it/s]Görüntüler işleniyor:  29%|██▉       | 16705/56883 [00:06<00:07, 5181.90it/s]Görüntüler işleniyor:  30%|███       | 17240/56883 [00:06<00:08, 4934.85it/s]Görüntüler işleniyor:  32%|███▏      | 18241/56883 [00:06<00:06, 6178.07it/s]Görüntüler işleniyor:  33%|███▎      | 18892/56883 [00:06<00:07, 5423.97it/s]Görüntüler işleniyor:  35%|███▍      | 19777/56883 [00:06<00:06, 5798.28it/s]Görüntüler işleniyor:  36%|███▌      | 20480/56883 [00:06<00:05, 6077.41it/s]Görüntüler işleniyor:  37%|███▋      | 21112/56883 [00:06<00:06, 5402.81it/s]Görüntüler işleniyor:  39%|███▊      | 21989/56883 [00:06<00:05, 6214.72it/s]Görüntüler işleniyor:  40%|███▉      | 22647/56883 [00:07<00:06, 5552.77it/s]Görüntüler işleniyor:  41%|████▏     | 23489/56883 [00:07<00:05, 6133.53it/s]Görüntüler işleniyor:  42%|████▏     | 24136/56883 [00:07<00:06, 5107.02it/s]Görüntüler işleniyor:  44%|████▍     | 25217/56883 [00:07<00:05, 6255.84it/s]Görüntüler işleniyor:  46%|████▌     | 25898/56883 [00:07<00:05, 5859.04it/s]Görüntüler işleniyor:  47%|████▋     | 26817/56883 [00:07<00:04, 6199.40it/s]Görüntüler işleniyor:  48%|████▊     | 27466/56883 [00:07<00:05, 5402.75it/s]Görüntüler işleniyor:  50%|████▉     | 28161/56883 [00:08<00:05, 5581.03it/s]Görüntüler işleniyor:  51%|█████     | 28744/56883 [00:08<00:05, 5532.85it/s]Görüntüler işleniyor:  52%|█████▏    | 29505/56883 [00:08<00:05, 5318.50it/s]Görüntüler işleniyor:  53%|█████▎    | 30052/56883 [00:08<00:05, 4999.25it/s]Görüntüler işleniyor:  54%|█████▎    | 30574/56883 [00:08<00:05, 5052.46it/s]Görüntüler işleniyor:  56%|█████▌    | 31681/56883 [00:08<00:03, 6558.80it/s]Görüntüler işleniyor:  57%|█████▋    | 32364/56883 [00:08<00:04, 6014.51it/s]Görüntüler işleniyor:  58%|█████▊    | 32990/56883 [00:08<00:03, 6074.92it/s]Görüntüler işleniyor:  59%|█████▉    | 33616/56883 [00:08<00:03, 5994.06it/s]Görüntüler işleniyor:  60%|██████    | 34246/56883 [00:09<00:03, 6076.84it/s]Görüntüler işleniyor:  61%|██████▏   | 34864/56883 [00:09<00:03, 5713.06it/s]Görüntüler işleniyor:  63%|██████▎   | 35713/56883 [00:09<00:03, 6459.93it/s]Görüntüler işleniyor:  64%|██████▍   | 36373/56883 [00:09<00:03, 5774.42it/s]Görüntüler işleniyor:  65%|██████▌   | 37035/56883 [00:09<00:03, 5967.59it/s]Görüntüler işleniyor:  66%|██████▋   | 37761/56883 [00:09<00:03, 5912.45it/s]Görüntüler işleniyor:  67%|██████▋   | 38365/56883 [00:09<00:03, 5724.49it/s]Görüntüler işleniyor:  69%|██████▉   | 39169/56883 [00:09<00:03, 5265.46it/s]Görüntüler işleniyor:  70%|███████   | 39863/56883 [00:10<00:03, 5668.21it/s]Görüntüler işleniyor:  71%|███████   | 40452/56883 [00:10<00:03, 5223.68it/s]Görüntüler işleniyor:  73%|███████▎  | 41409/56883 [00:10<00:02, 6009.52it/s]Görüntüler işleniyor:  74%|███████▍  | 42027/56883 [00:10<00:02, 5761.94it/s]Görüntüler işleniyor:  75%|███████▌  | 42817/56883 [00:10<00:02, 5658.88it/s]Görüntüler işleniyor:  77%|███████▋  | 43713/56883 [00:10<00:02, 6161.14it/s]Görüntüler işleniyor:  78%|███████▊  | 44338/56883 [00:10<00:02, 5825.70it/s]Görüntüler işleniyor:  79%|███████▉  | 44993/56883 [00:10<00:02, 5797.82it/s]Görüntüler işleniyor:  80%|████████  | 45747/56883 [00:11<00:01, 6230.14it/s]Görüntüler işleniyor:  82%|████████▏ | 46380/56883 [00:11<00:01, 5986.67it/s]Görüntüler işleniyor:  83%|████████▎ | 46986/56883 [00:11<00:01, 5869.48it/s]Görüntüler işleniyor:  84%|████████▎ | 47577/56883 [00:11<00:01, 5717.51it/s]Görüntüler işleniyor:  85%|████████▍ | 48152/56883 [00:11<00:01, 5223.85it/s]Görüntüler işleniyor:  86%|████████▌ | 48769/56883 [00:11<00:01, 5365.17it/s]Görüntüler işleniyor:  87%|████████▋ | 49345/56883 [00:11<00:01, 5400.48it/s]Görüntüler işleniyor:  88%|████████▊ | 49890/56883 [00:11<00:01, 5394.34it/s]Görüntüler işleniyor:  89%|████████▊ | 50433/56883 [00:11<00:01, 4527.24it/s]Görüntüler işleniyor:  90%|████████▉ | 51115/56883 [00:12<00:01, 5103.47it/s]Görüntüler işleniyor:  91%|█████████▏| 51968/56883 [00:12<00:00, 5995.87it/s]Görüntüler işleniyor:  92%|█████████▏| 52598/56883 [00:12<00:00, 5316.03it/s]Görüntüler işleniyor:  93%|█████████▎| 53185/56883 [00:12<00:00, 5280.46it/s]Görüntüler işleniyor:  95%|█████████▍| 53760/56883 [00:12<00:00, 5382.27it/s]Görüntüler işleniyor:  95%|█████████▌| 54316/56883 [00:13<00:01, 1286.62it/s]Görüntüler işleniyor:  96%|█████████▌| 54718/56883 [00:15<00:03, 606.29it/s] Görüntüler işleniyor:  97%|█████████▋| 55006/56883 [00:16<00:03, 491.26it/s]Görüntüler işleniyor:  98%|█████████▊| 55489/56883 [00:17<00:02, 566.72it/s]Görüntüler işleniyor:  98%|█████████▊| 55662/56883 [00:19<00:03, 347.97it/s]Görüntüler işleniyor:  99%|█████████▉| 56513/56883 [00:19<00:00, 598.19it/s]Görüntüler işleniyor: 100%|█████████▉| 56673/56883 [00:19<00:00, 578.14it/s]Görüntüler işleniyor: 100%|██████████| 56883/56883 [00:19<00:00, 2875.05it/s]
+{
+ "bozuk_dosya": {},
+ "cok_kucuk": {},
+ "celiskili_etiket": {
+  "pd/test": 8,
+  "pd/train": 10
+ },
+ "birebir_kopya": {
+  "pd/test": 3,
+  "pv/test": 7,
+  "pv/train": 14
+ },
+ "pd_test_train_yakin_kopya": 3,
+ "pd_train_ici_yakin_kopya": 53,
+ "pv_test_train_phash_uzaklik": {
+  "0": 0,
+  "<=2": 19,
+  "<=4": 254,
+  "n_test": 10702
+ },
+ "pv_test_sizinti_cikarilan": {
+  "a_leafmap_grup": 10,
+  "b_ayni_ad_phash<=10": 25,
+  "c_phash<=2": 18,
+  "toplam_birlesim": 51
+ },
+ "pv_grup_kesisim": {
+  "train_val yaprak grubu (0 olmalı)": 0,
+  "train_val ayni_ad (0 olmalı)": 0,
+  "train_test kesin yaprak kimliği (0 olmalı)": 0,
+  "val_test kesin yaprak kimliği (0 olmalı)": 0
+ },
+ "pv_leafmap_eslesme_orani": 0.7456035355860418,
+ "son_dagilim": {
+  "pd/test": 222,
+  "pd/train": 1937,
+  "pd/val": 342,
+  "pv/test": 10651,
+  "pv/train": 39228,
+  "pv/val": 4354
+ },
+ "cikarilan_toplam": 149,
+ "subset": null
+}
+normalizasyon: {'mean': [0.46750399888714766, 0.4906193552765809, 0.4102722744030383], 'std': [0.19211256906881358, 0.16753720277746598, 0.21170236526097988], 'n_images': 5000}

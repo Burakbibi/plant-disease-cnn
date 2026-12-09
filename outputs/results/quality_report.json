@@ -1,0 +1,44 @@
+{
+ "bozuk_dosya": {},
+ "cok_kucuk": {},
+ "celiskili_etiket": {
+  "pd/test": 8,
+  "pd/train": 10
+ },
+ "birebir_kopya": {
+  "pd/test": 3,
+  "pv/test": 7,
+  "pv/train": 14
+ },
+ "pd_test_train_yakin_kopya": 3,
+ "pd_train_ici_yakin_kopya": 53,
+ "pv_test_train_phash_uzaklik": {
+  "0": 0,
+  "<=2": 19,
+  "<=4": 254,
+  "n_test": 10702
+ },
+ "pv_test_sizinti_cikarilan": {
+  "a_leafmap_grup": 10,
+  "b_ayni_ad_phash<=10": 25,
+  "c_phash<=2": 18,
+  "toplam_birlesim": 51
+ },
+ "pv_grup_kesisim": {
+  "train_val yaprak grubu (0 olmalı)": 0,
+  "train_val ayni_ad (0 olmalı)": 0,
+  "train_test kesin yaprak kimliği (0 olmalı)": 0,
+  "val_test kesin yaprak kimliği (0 olmalı)": 0
+ },
+ "pv_leafmap_eslesme_orani": 0.7456035355860418,
+ "son_dagilim": {
+  "pd/test": 222,
+  "pd/train": 1937,
+  "pd/val": 342,
+  "pv/test": 10651,
+  "pv/train": 39228,
+  "pv/val": 4354
+ },
+ "cikarilan_toplam": 149,
+ "subset": null
+}

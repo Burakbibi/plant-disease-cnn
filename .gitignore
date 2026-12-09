@@ -1,0 +1,16 @@
+# Veri (indirme betiği yeniden oluşturur)
+data/
+# Eğitim ara çıktıları (büyük)
+outputs/checkpoints/
+outputs/results/logits.npz
+outputs_smoke/
+# Python / ortam
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradio/
+flagged/
+
+# Kurum yönergesi ve iç plan (paylaşılmaz)
+documents/

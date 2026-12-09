@@ -1,0 +1,75 @@
+{
+ "pv": {
+  "n": 54233,
+  "n_classes": 38,
+  "split": {
+   "train": 39228,
+   "test": 10651,
+   "val": 4354
+  },
+  "min_class": [
+   "Potato___healthy",
+   152
+  ],
+  "max_class": [
+   "Orange___Haunglongbing_(Citrus_greening)",
+   5507
+  ],
+  "imbalance_ratio": 36.23026315789474,
+  "n_plants": 14,
+  "n_healthy_classes": 12
+ },
+ "pd": {
+  "n": 2501,
+  "n_classes": 28,
+  "split": {
+   "train": 1937,
+   "val": 342,
+   "test": 222
+  },
+  "min_class": [
+   "Tomato___Spider_mites Two-spotted_spider_mite",
+   2
+  ],
+  "max_class": [
+   "Corn_(maize)___Northern_Leaf_Blight",
+   184
+  ],
+  "n_test_classes": 27
+ },
+ "boyut": {
+  "pv_unique_sizes": {
+   "256x256": 54305
+  },
+  "pd_width_median": 800.0,
+  "pd_height_median": 667.0,
+  "pd_width_min_max": [
+   115,
+   6000
+  ],
+  "pd_height_min_max": [
+   69,
+   6000
+  ],
+  "modes": {
+   "pd/CMYK": 5,
+   "pd/L": 1,
+   "pd/RGB": 2567,
+   "pd/RGBA": 5,
+   "pv/RGB": 54304,
+   "pv/RGBA": 1
+  }
+ },
+ "renk": {
+  "pd": {
+   "parlaklik_ort": 130.14649739203736,
+   "parlaklik_std": 39.065456200672,
+   "yesil_baskinlik_ort": 29.87405110219359
+  },
+  "pv": {
+   "parlaklik_ort": 120.70740860132756,
+   "parlaklik_std": 19.507237692941196,
+   "yesil_baskinlik_ort": 12.93160804725354
+  }
+ }
+}
