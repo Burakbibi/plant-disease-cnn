@@ -14,3 +14,4 @@ flagged/
 
 # Kurum yönergesi ve iç plan (paylaşılmaz)
 documents/
+outputs/results/e3/logits_e3.npz

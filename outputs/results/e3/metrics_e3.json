@@ -1,0 +1,1057 @@
+{
+ "label": "Geliştirilmiş CNN + PlantDoc + gerçekçi arka plan",
+ "params": 1949958,
+ "n_train": 68032,
+ "n_crops": 6373,
+ "best_epoch": 24,
+ "epochs_run": 29,
+ "train_minutes": 21.51902104616165,
+ "p_composite": 0.6,
+ "crop_repeat": 3,
+ "pv_test": {
+  "n": 10651,
+  "n_classes_present": 38,
+  "accuracy": 0.9708008637686603,
+  "top3_accuracy": 0.997089475166651,
+  "precision_macro": 0.9643028983501787,
+  "recall_macro": 0.9654181062666863,
+  "f1_macro": 0.9638294608267816,
+  "f1_weighted": 0.970810347167164,
+  "per_class": {
+   "Apple___Apple_scab": {
+    "precision": 0.9915966386554622,
+    "recall": 0.9291338582677166,
+    "f1": 0.959349593495935,
+    "support": 127
+   },
+   "Apple___Black_rot": {
+    "precision": 0.9788732394366197,
+    "recall": 0.952054794520548,
+    "f1": 0.9652777777777778,
+    "support": 146
+   },
+   "Apple___Cedar_apple_rust": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 52
+   },
+   "Apple___healthy": {
+    "precision": 0.9551724137931035,
+    "recall": 0.9753521126760564,
+    "f1": 0.9651567944250871,
+    "support": 284
+   },
+   "Blueberry___healthy": {
+    "precision": 0.9818181818181818,
+    "recall": 1.0,
+    "f1": 0.9908256880733946,
+    "support": 324
+   },
+   "Cherry_(including_sour)___Powdery_mildew": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 219
+   },
+   "Cherry_(including_sour)___healthy": {
+    "precision": 0.7533333333333333,
+    "recall": 1.0,
+    "f1": 0.8593155893536122,
+    "support": 113
+   },
+   "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "precision": 0.9047619047619048,
+    "recall": 0.8878504672897196,
+    "f1": 0.8962264150943396,
+    "support": 107
+   },
+   "Corn_(maize)___Common_rust_": {
+    "precision": 0.9815668202764977,
+    "recall": 0.9815668202764977,
+    "f1": 0.9815668202764977,
+    "support": 217
+   },
+   "Corn_(maize)___Northern_Leaf_Blight": {
+    "precision": 0.9276018099547512,
+    "recall": 0.9403669724770642,
+    "f1": 0.9339407744874715,
+    "support": 218
+   },
+   "Corn_(maize)___healthy": {
+    "precision": 1.0,
+    "recall": 0.9919678714859438,
+    "f1": 0.9959677419354839,
+    "support": 249
+   },
+   "Grape___Black_rot": {
+    "precision": 0.9940828402366864,
+    "recall": 1.0,
+    "f1": 0.9970326409495549,
+    "support": 168
+   },
+   "Grape___Esca_(Black_Measles)": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 283
+   },
+   "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "precision": 0.9855072463768116,
+    "recall": 1.0,
+    "f1": 0.9927007299270073,
+    "support": 204
+   },
+   "Grape___healthy": {
+    "precision": 0.9519230769230769,
+    "recall": 0.99,
+    "f1": 0.9705882352941176,
+    "support": 100
+   },
+   "Orange___Haunglongbing_(Citrus_greening)": {
+    "precision": 0.9969356486210419,
+    "recall": 0.9959183673469387,
+    "f1": 0.9964267483409903,
+    "support": 980
+   },
+   "Peach___Bacterial_spot": {
+    "precision": 0.9944444444444445,
+    "recall": 0.9907749077490775,
+    "f1": 0.9926062846580407,
+    "support": 542
+   },
+   "Peach___healthy": {
+    "precision": 1.0,
+    "recall": 0.9859154929577465,
+    "f1": 0.9929078014184397,
+    "support": 71
+   },
+   "Pepper,_bell___Bacterial_spot": {
+    "precision": 0.9532163742690059,
+    "recall": 0.9819277108433735,
+    "f1": 0.9673590504451038,
+    "support": 166
+   },
+   "Pepper,_bell___healthy": {
+    "precision": 0.9889705882352942,
+    "recall": 0.950530035335689,
+    "f1": 0.9693693693693693,
+    "support": 283
+   },
+   "Potato___Early_blight": {
+    "precision": 0.975609756097561,
+    "recall": 0.975609756097561,
+    "f1": 0.975609756097561,
+    "support": 164
+   },
+   "Potato___Late_blight": {
+    "precision": 0.8986784140969163,
+    "recall": 0.9622641509433962,
+    "f1": 0.929384965831435,
+    "support": 212
+   },
+   "Potato___healthy": {
+    "precision": 0.967741935483871,
+    "recall": 0.9375,
+    "f1": 0.9523809523809523,
+    "support": 32
+   },
+   "Raspberry___healthy": {
+    "precision": 0.9924812030075187,
+    "recall": 0.8148148148148148,
+    "f1": 0.8949152542372881,
+    "support": 162
+   },
+   "Soybean___healthy": {
+    "precision": 0.9865424430641822,
+    "recall": 0.9906444906444907,
+    "f1": 0.9885892116182573,
+    "support": 962
+   },
+   "Squash___Powdery_mildew": {
+    "precision": 1.0,
+    "recall": 0.9841269841269841,
+    "f1": 0.992,
+    "support": 378
+   },
+   "Strawberry___Leaf_scorch": {
+    "precision": 1.0,
+    "recall": 0.99,
+    "f1": 0.9949748743718593,
+    "support": 200
+   },
+   "Strawberry___healthy": {
+    "precision": 0.975609756097561,
+    "recall": 1.0,
+    "f1": 0.9876543209876543,
+    "support": 80
+   },
+   "Tomato___Bacterial_spot": {
+    "precision": 0.9436936936936937,
+    "recall": 0.9610091743119266,
+    "f1": 0.9522727272727273,
+    "support": 436
+   },
+   "Tomato___Early_blight": {
+    "precision": 0.967391304347826,
+    "recall": 0.827906976744186,
+    "f1": 0.8922305764411027,
+    "support": 215
+   },
+   "Tomato___Late_blight": {
+    "precision": 0.9329446064139941,
+    "recall": 0.8743169398907104,
+    "f1": 0.9026798307475318,
+    "support": 366
+   },
+   "Tomato___Leaf_Mold": {
+    "precision": 0.9550561797752809,
+    "recall": 0.9883720930232558,
+    "f1": 0.9714285714285714,
+    "support": 172
+   },
+   "Tomato___Septoria_leaf_spot": {
+    "precision": 0.9634146341463414,
+    "recall": 0.9376854599406528,
+    "f1": 0.9503759398496241,
+    "support": 337
+   },
+   "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "precision": 0.9516616314199395,
+    "recall": 0.9905660377358491,
+    "f1": 0.9707241910631741,
+    "support": 318
+   },
+   "Tomato___Target_Spot": {
+    "precision": 0.8594771241830066,
+    "recall": 0.9131944444444444,
+    "f1": 0.8855218855218855,
+    "support": 288
+   },
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "precision": 1.0,
+    "recall": 0.9845173041894353,
+    "f1": 0.992198256080771,
+    "support": 1098
+   },
+   "Tomato___Tomato_mosaic_virus": {
+    "precision": 0.9850746268656716,
+    "recall": 1.0,
+    "f1": 0.9924812030075187,
+    "support": 66
+   },
+   "Tomato___healthy": {
+    "precision": 0.9483282674772037,
+    "recall": 1.0,
+    "f1": 0.9734789391575663,
+    "support": 312
+   }
+  },
+  "top_confusions": [
+   {
+    "true": "Tomato___Late_blight",
+    "pred": "Potato___Late_blight",
+    "count": 22
+   },
+   {
+    "true": "Raspberry___healthy",
+    "pred": "Cherry_(including_sour)___healthy",
+    "count": 20
+   },
+   {
+    "true": "Tomato___Early_blight",
+    "pred": "Tomato___Target_Spot",
+    "count": 17
+   },
+   {
+    "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "pred": "Tomato___Bacterial_spot",
+    "count": 15
+   },
+   {
+    "true": "Tomato___Target_Spot",
+    "pred": "Tomato___healthy",
+    "count": 13
+   },
+   {
+    "true": "Tomato___Septoria_leaf_spot",
+    "pred": "Tomato___Target_Spot",
+    "count": 12
+   },
+   {
+    "true": "Tomato___Early_blight",
+    "pred": "Tomato___Late_blight",
+    "count": 11
+   },
+   {
+    "true": "Tomato___Bacterial_spot",
+    "pred": "Tomato___Target_Spot",
+    "count": 10
+   },
+   {
+    "true": "Corn_(maize)___Northern_Leaf_Blight",
+    "pred": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "count": 10
+   },
+   {
+    "true": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "pred": "Corn_(maize)___Northern_Leaf_Blight",
+    "count": 10
+   }
+  ]
+ },
+ "pd_test": {
+  "n": 222,
+  "n_classes_present": 27,
+  "accuracy": 0.5765765765765766,
+  "top3_accuracy": 0.8288288288288288,
+  "precision_macro": 0.6110668138445916,
+  "recall_macro": 0.561713697824809,
+  "f1_macro": 0.5639103276298353,
+  "f1_weighted": 0.5852225592264628,
+  "per_class": {
+   "Apple___Apple_scab": {
+    "precision": 0.5714285714285714,
+    "recall": 0.4,
+    "f1": 0.47058823529411764,
+    "support": 10
+   },
+   "Apple___Cedar_apple_rust": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666,
+    "support": 10
+   },
+   "Apple___healthy": {
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1": 0.6666666666666666,
+    "support": 9
+   },
+   "Blueberry___healthy": {
+    "precision": 0.5,
+    "recall": 0.8,
+    "f1": 0.6153846153846154,
+    "support": 10
+   },
+   "Cherry_(including_sour)___healthy": {
+    "precision": 0.25,
+    "recall": 0.1,
+    "f1": 0.14285714285714285,
+    "support": 10
+   },
+   "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "precision": 0.2,
+    "recall": 0.3333333333333333,
+    "f1": 0.25,
+    "support": 3
+   },
+   "Corn_(maize)___Common_rust_": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8,
+    "f1": 0.8421052631578947,
+    "support": 10
+   },
+   "Corn_(maize)___Northern_Leaf_Blight": {
+    "precision": 0.6666666666666666,
+    "recall": 0.6,
+    "f1": 0.631578947368421,
+    "support": 10
+   },
+   "Grape___Black_rot": {
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333,
+    "support": 8
+   },
+   "Grape___healthy": {
+    "precision": 0.9090909090909091,
+    "recall": 0.8333333333333334,
+    "f1": 0.8695652173913043,
+    "support": 12
+   },
+   "Peach___healthy": {
+    "precision": 0.8,
+    "recall": 0.8888888888888888,
+    "f1": 0.8421052631578947,
+    "support": 9
+   },
+   "Pepper,_bell___Bacterial_spot": {
+    "precision": 0.4,
+    "recall": 0.2222222222222222,
+    "f1": 0.2857142857142857,
+    "support": 9
+   },
+   "Pepper,_bell___healthy": {
+    "precision": 0.8571428571428571,
+    "recall": 0.75,
+    "f1": 0.8,
+    "support": 8
+   },
+   "Potato___Early_blight": {
+    "precision": 0.2857142857142857,
+    "recall": 0.3333333333333333,
+    "f1": 0.3076923076923077,
+    "support": 6
+   },
+   "Potato___Late_blight": {
+    "precision": 0.125,
+    "recall": 0.2,
+    "f1": 0.15384615384615385,
+    "support": 5
+   },
+   "Raspberry___healthy": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "support": 7
+   },
+   "Soybean___healthy": {
+    "precision": 0.46153846153846156,
+    "recall": 0.75,
+    "f1": 0.5714285714285714,
+    "support": 8
+   },
+   "Squash___Powdery_mildew": {
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "f1": 0.9090909090909091,
+    "support": 6
+   },
+   "Strawberry___healthy": {
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333,
+    "support": 8
+   },
+   "Tomato___Bacterial_spot": {
+    "precision": 0.13333333333333333,
+    "recall": 0.2857142857142857,
+    "f1": 0.18181818181818182,
+    "support": 7
+   },
+   "Tomato___Early_blight": {
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1": 0.6666666666666666,
+    "support": 9
+   },
+   "Tomato___Late_blight": {
+    "precision": 0.8,
+    "recall": 0.4444444444444444,
+    "f1": 0.5714285714285714,
+    "support": 9
+   },
+   "Tomato___Leaf_Mold": {
+    "precision": 0.6666666666666666,
+    "recall": 0.3333333333333333,
+    "f1": 0.4444444444444444,
+    "support": 6
+   },
+   "Tomato___Septoria_leaf_spot": {
+    "precision": 0.5,
+    "recall": 0.6,
+    "f1": 0.5454545454545454,
+    "support": 10
+   },
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "precision": 0.4,
+    "recall": 0.4,
+    "f1": 0.4,
+    "support": 5
+   },
+   "Tomato___Tomato_mosaic_virus": {
+    "precision": 0.75,
+    "recall": 0.3,
+    "f1": 0.42857142857142855,
+    "support": 10
+   },
+   "Tomato___healthy": {
+    "precision": 0.5,
+    "recall": 0.375,
+    "f1": 0.42857142857142855,
+    "support": 8
+   }
+  },
+  "top_confusions": [
+   {
+    "true": "Cherry_(including_sour)___healthy",
+    "pred": "Blueberry___healthy",
+    "count": 5
+   },
+   {
+    "true": "Pepper,_bell___Bacterial_spot",
+    "pred": "Tomato___Bacterial_spot",
+    "count": 4
+   },
+   {
+    "true": "Tomato___Tomato_mosaic_virus",
+    "pred": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "count": 3
+   },
+   {
+    "true": "Corn_(maize)___Northern_Leaf_Blight",
+    "pred": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "count": 3
+   },
+   {
+    "true": "Potato___Early_blight",
+    "pred": "Potato___Late_blight",
+    "count": 3
+   },
+   {
+    "true": "Apple___Apple_scab",
+    "pred": "Strawberry___Leaf_scorch",
+    "count": 2
+   },
+   {
+    "true": "Tomato___Septoria_leaf_spot",
+    "pred": "Tomato___Bacterial_spot",
+    "count": 2
+   },
+   {
+    "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "pred": "Pepper,_bell___Bacterial_spot",
+    "count": 2
+   },
+   {
+    "true": "Potato___Late_blight",
+    "pred": "Potato___Early_blight",
+    "count": 2
+   },
+   {
+    "true": "Pepper,_bell___healthy",
+    "pred": "Soybean___healthy",
+    "count": 2
+   }
+  ],
+  "restricted_to_pd_classes": {
+   "n": 222,
+   "n_classes_present": 27,
+   "accuracy": 0.5900900900900901,
+   "top3_accuracy": 0.8423423423423423,
+   "precision_macro": 0.6036447092002648,
+   "recall_macro": 0.573750734861846,
+   "f1_macro": 0.5688001848072742,
+   "f1_weighted": 0.591099023926457
+  }
+ },
+ "pv_val": {
+  "n": 4354,
+  "n_classes_present": 38,
+  "accuracy": 0.9602664216812127,
+  "top3_accuracy": 0.9970142397795131,
+  "precision_macro": 0.9529416359821535,
+  "recall_macro": 0.9489663600186701,
+  "f1_macro": 0.949068947321445,
+  "f1_weighted": 0.9600110438117899,
+  "per_class": {
+   "Apple___Apple_scab": {
+    "precision": 0.98,
+    "recall": 0.9423076923076923,
+    "f1": 0.9607843137254902,
+    "support": 52
+   },
+   "Apple___Black_rot": {
+    "precision": 0.9761904761904762,
+    "recall": 0.9761904761904762,
+    "f1": 0.9761904761904762,
+    "support": 42
+   },
+   "Apple___Cedar_apple_rust": {
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.9743589743589743,
+    "support": 20
+   },
+   "Apple___healthy": {
+    "precision": 0.9618320610687023,
+    "recall": 0.9333333333333333,
+    "f1": 0.9473684210526315,
+    "support": 135
+   },
+   "Blueberry___healthy": {
+    "precision": 0.9147286821705426,
+    "recall": 1.0,
+    "f1": 0.9554655870445344,
+    "support": 118
+   },
+   "Cherry_(including_sour)___Powdery_mildew": {
+    "precision": 1.0,
+    "recall": 0.9411764705882353,
+    "f1": 0.9696969696969697,
+    "support": 85
+   },
+   "Cherry_(including_sour)___healthy": {
+    "precision": 0.96,
+    "recall": 0.9863013698630136,
+    "f1": 0.972972972972973,
+    "support": 73
+   },
+   "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "precision": 1.0,
+    "recall": 0.6829268292682927,
+    "f1": 0.8115942028985508,
+    "support": 41
+   },
+   "Corn_(maize)___Common_rust_": {
+    "precision": 0.9702970297029703,
+    "recall": 0.98,
+    "f1": 0.9751243781094527,
+    "support": 100
+   },
+   "Corn_(maize)___Northern_Leaf_Blight": {
+    "precision": 0.8351648351648352,
+    "recall": 0.95,
+    "f1": 0.8888888888888888,
+    "support": 80
+   },
+   "Corn_(maize)___healthy": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 91
+   },
+   "Grape___Black_rot": {
+    "precision": 0.9433962264150944,
+    "recall": 1.0,
+    "f1": 0.970873786407767,
+    "support": 100
+   },
+   "Grape___Esca_(Black_Measles)": {
+    "precision": 1.0,
+    "recall": 0.9722222222222222,
+    "f1": 0.9859154929577465,
+    "support": 108
+   },
+   "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "precision": 0.9882352941176471,
+    "recall": 1.0,
+    "f1": 0.9940828402366864,
+    "support": 84
+   },
+   "Grape___healthy": {
+    "precision": 0.972972972972973,
+    "recall": 1.0,
+    "f1": 0.9863013698630136,
+    "support": 36
+   },
+   "Orange___Haunglongbing_(Citrus_greening)": {
+    "precision": 0.9977827050997783,
+    "recall": 0.995575221238938,
+    "f1": 0.9966777408637874,
+    "support": 452
+   },
+   "Peach___Bacterial_spot": {
+    "precision": 0.9772727272727273,
+    "recall": 0.9828571428571429,
+    "f1": 0.98005698005698,
+    "support": 175
+   },
+   "Peach___healthy": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 27
+   },
+   "Pepper,_bell___Bacterial_spot": {
+    "precision": 1.0,
+    "recall": 0.8571428571428571,
+    "f1": 0.9230769230769231,
+    "support": 84
+   },
+   "Pepper,_bell___healthy": {
+    "precision": 0.95,
+    "recall": 0.957983193277311,
+    "f1": 0.9539748953974896,
+    "support": 119
+   },
+   "Potato___Early_blight": {
+    "precision": 0.9753086419753086,
+    "recall": 0.9404761904761905,
+    "f1": 0.9575757575757575,
+    "support": 84
+   },
+   "Potato___Late_blight": {
+    "precision": 0.8275862068965517,
+    "recall": 0.9473684210526315,
+    "f1": 0.8834355828220859,
+    "support": 76
+   },
+   "Potato___healthy": {
+    "precision": 0.8571428571428571,
+    "recall": 1.0,
+    "f1": 0.9230769230769231,
+    "support": 12
+   },
+   "Raspberry___healthy": {
+    "precision": 0.92,
+    "recall": 0.9583333333333334,
+    "f1": 0.9387755102040817,
+    "support": 24
+   },
+   "Soybean___healthy": {
+    "precision": 0.9832935560859188,
+    "recall": 1.0,
+    "f1": 0.9915764139590855,
+    "support": 412
+   },
+   "Squash___Powdery_mildew": {
+    "precision": 0.993103448275862,
+    "recall": 0.993103448275862,
+    "f1": 0.993103448275862,
+    "support": 145
+   },
+   "Strawberry___Leaf_scorch": {
+    "precision": 1.0,
+    "recall": 0.9540229885057471,
+    "f1": 0.9764705882352941,
+    "support": 87
+   },
+   "Strawberry___healthy": {
+    "precision": 0.9705882352941176,
+    "recall": 0.9166666666666666,
+    "f1": 0.9428571428571428,
+    "support": 36
+   },
+   "Tomato___Bacterial_spot": {
+    "precision": 0.9731543624161074,
+    "recall": 0.8630952380952381,
+    "f1": 0.9148264984227129,
+    "support": 168
+   },
+   "Tomato___Early_blight": {
+    "precision": 0.875,
+    "recall": 0.7368421052631579,
+    "f1": 0.8,
+    "support": 76
+   },
+   "Tomato___Late_blight": {
+    "precision": 0.971830985915493,
+    "recall": 0.9019607843137255,
+    "f1": 0.9355932203389831,
+    "support": 153
+   },
+   "Tomato___Leaf_Mold": {
+    "precision": 0.9487179487179487,
+    "recall": 0.9736842105263158,
+    "f1": 0.961038961038961,
+    "support": 76
+   },
+   "Tomato___Septoria_leaf_spot": {
+    "precision": 0.9072847682119205,
+    "recall": 0.958041958041958,
+    "f1": 0.9319727891156463,
+    "support": 143
+   },
+   "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "precision": 0.9290780141843972,
+    "recall": 0.9632352941176471,
+    "f1": 0.9458483754512635,
+    "support": 136
+   },
+   "Tomato___Target_Spot": {
+    "precision": 0.7983870967741935,
+    "recall": 0.8608695652173913,
+    "f1": 0.8284518828451883,
+    "support": 115
+   },
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "precision": 0.9976359338061466,
+    "recall": 0.9929411764705882,
+    "f1": 0.9952830188679245,
+    "support": 425
+   },
+   "Tomato___Tomato_mosaic_virus": {
+    "precision": 0.95,
+    "recall": 1.0,
+    "f1": 0.9743589743589743,
+    "support": 38
+   },
+   "Tomato___healthy": {
+    "precision": 0.9057971014492754,
+    "recall": 0.9920634920634921,
+    "f1": 0.946969696969697,
+    "support": 126
+   }
+  },
+  "top_confusions": [
+   {
+    "true": "Tomato___Bacterial_spot",
+    "pred": "Tomato___Target_Spot",
+    "count": 18
+   },
+   {
+    "true": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "pred": "Corn_(maize)___Northern_Leaf_Blight",
+    "count": 13
+   },
+   {
+    "true": "Tomato___Late_blight",
+    "pred": "Potato___Late_blight",
+    "count": 10
+   },
+   {
+    "true": "Tomato___Target_Spot",
+    "pred": "Tomato___healthy",
+    "count": 10
+   },
+   {
+    "true": "Apple___healthy",
+    "pred": "Blueberry___healthy",
+    "count": 9
+   },
+   {
+    "true": "Pepper,_bell___Bacterial_spot",
+    "pred": "Tomato___Septoria_leaf_spot",
+    "count": 7
+   },
+   {
+    "true": "Tomato___Early_blight",
+    "pred": "Tomato___Target_Spot",
+    "count": 6
+   },
+   {
+    "true": "Tomato___Early_blight",
+    "pred": "Tomato___Septoria_leaf_spot",
+    "count": 6
+   },
+   {
+    "true": "Potato___Early_blight",
+    "pred": "Potato___Late_blight",
+    "count": 4
+   },
+   {
+    "true": "Tomato___Target_Spot",
+    "pred": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "count": 4
+   }
+  ]
+ },
+ "pd_val": {
+  "n": 342,
+  "n_classes_present": 27,
+  "accuracy": 0.5467836257309941,
+  "top3_accuracy": 0.7953216374269005,
+  "precision_macro": 0.5337337893718765,
+  "recall_macro": 0.5144072244691439,
+  "f1_macro": 0.5136413714312216,
+  "f1_weighted": 0.5375523380827373,
+  "per_class": {
+   "Apple___Apple_scab": {
+    "precision": 0.3333333333333333,
+    "recall": 0.16666666666666666,
+    "f1": 0.2222222222222222,
+    "support": 12
+   },
+   "Apple___Cedar_apple_rust": {
+    "precision": 0.6666666666666666,
+    "recall": 0.5,
+    "f1": 0.5714285714285714,
+    "support": 12
+   },
+   "Apple___healthy": {
+    "precision": 0.7142857142857143,
+    "recall": 0.8333333333333334,
+    "f1": 0.7692307692307693,
+    "support": 12
+   },
+   "Blueberry___healthy": {
+    "precision": 0.5789473684210527,
+    "recall": 0.6875,
+    "f1": 0.6285714285714286,
+    "support": 16
+   },
+   "Cherry_(including_sour)___healthy": {
+    "precision": 0.5555555555555556,
+    "recall": 0.7142857142857143,
+    "f1": 0.625,
+    "support": 7
+   },
+   "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "precision": 0.6666666666666666,
+    "recall": 0.4444444444444444,
+    "f1": 0.5333333333333333,
+    "support": 9
+   },
+   "Corn_(maize)___Common_rust_": {
+    "precision": 0.8125,
+    "recall": 0.8125,
+    "f1": 0.8125,
+    "support": 16
+   },
+   "Corn_(maize)___Northern_Leaf_Blight": {
+    "precision": 0.6666666666666666,
+    "recall": 0.8461538461538461,
+    "f1": 0.7457627118644068,
+    "support": 26
+   },
+   "Grape___Black_rot": {
+    "precision": 0.4444444444444444,
+    "recall": 0.5,
+    "f1": 0.47058823529411764,
+    "support": 8
+   },
+   "Grape___healthy": {
+    "precision": 0.625,
+    "recall": 0.5555555555555556,
+    "f1": 0.5882352941176471,
+    "support": 9
+   },
+   "Peach___healthy": {
+    "precision": 0.875,
+    "recall": 0.9333333333333333,
+    "f1": 0.9032258064516129,
+    "support": 15
+   },
+   "Pepper,_bell___Bacterial_spot": {
+    "precision": 0.7142857142857143,
+    "recall": 0.5555555555555556,
+    "f1": 0.625,
+    "support": 9
+   },
+   "Pepper,_bell___healthy": {
+    "precision": 0.6,
+    "recall": 0.375,
+    "f1": 0.46153846153846156,
+    "support": 8
+   },
+   "Potato___Early_blight": {
+    "precision": 0.3333333333333333,
+    "recall": 0.25,
+    "f1": 0.2857142857142857,
+    "support": 16
+   },
+   "Potato___Late_blight": {
+    "precision": 0.35,
+    "recall": 0.5,
+    "f1": 0.4117647058823529,
+    "support": 14
+   },
+   "Raspberry___healthy": {
+    "precision": 0.5263157894736842,
+    "recall": 0.5882352941176471,
+    "f1": 0.5555555555555556,
+    "support": 17
+   },
+   "Soybean___healthy": {
+    "precision": 0.3333333333333333,
+    "recall": 0.375,
+    "f1": 0.35294117647058826,
+    "support": 8
+   },
+   "Squash___Powdery_mildew": {
+    "precision": 0.9333333333333333,
+    "recall": 0.7777777777777778,
+    "f1": 0.8484848484848485,
+    "support": 18
+   },
+   "Strawberry___healthy": {
+    "precision": 0.6,
+    "recall": 0.6923076923076923,
+    "f1": 0.6428571428571429,
+    "support": 13
+   },
+   "Tomato___Bacterial_spot": {
+    "precision": 0.2,
+    "recall": 0.13333333333333333,
+    "f1": 0.16,
+    "support": 15
+   },
+   "Tomato___Early_blight": {
+    "precision": 0.25,
+    "recall": 0.18181818181818182,
+    "f1": 0.21052631578947367,
+    "support": 11
+   },
+   "Tomato___Late_blight": {
+    "precision": 0.4166666666666667,
+    "recall": 0.35714285714285715,
+    "f1": 0.38461538461538464,
+    "support": 14
+   },
+   "Tomato___Leaf_Mold": {
+    "precision": 0.625,
+    "recall": 0.38461538461538464,
+    "f1": 0.47619047619047616,
+    "support": 13
+   },
+   "Tomato___Septoria_leaf_spot": {
+    "precision": 0.3870967741935484,
+    "recall": 0.631578947368421,
+    "f1": 0.48,
+    "support": 19
+   },
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "precision": 0.5833333333333334,
+    "recall": 0.7,
+    "f1": 0.6363636363636364,
+    "support": 10
+   },
+   "Tomato___Tomato_mosaic_virus": {
+    "precision": 0.3333333333333333,
+    "recall": 0.14285714285714285,
+    "f1": 0.2,
+    "support": 7
+   },
+   "Tomato___healthy": {
+    "precision": 0.2857142857142857,
+    "recall": 0.25,
+    "f1": 0.26666666666666666,
+    "support": 8
+   }
+  },
+  "top_confusions": [
+   {
+    "true": "Tomato___Bacterial_spot",
+    "pred": "Tomato___Septoria_leaf_spot",
+    "count": 7
+   },
+   {
+    "true": "Potato___Early_blight",
+    "pred": "Potato___Late_blight",
+    "count": 5
+   },
+   {
+    "true": "Tomato___Early_blight",
+    "pred": "Tomato___Septoria_leaf_spot",
+    "count": 4
+   },
+   {
+    "true": "Apple___Apple_scab",
+    "pred": "Strawberry___Leaf_scorch",
+    "count": 3
+   },
+   {
+    "true": "Grape___healthy",
+    "pred": "Strawberry___healthy",
+    "count": 3
+   },
+   {
+    "true": "Potato___Late_blight",
+    "pred": "Tomato___Late_blight",
+    "count": 3
+   },
+   {
+    "true": "Potato___Late_blight",
+    "pred": "Potato___Early_blight",
+    "count": 3
+   },
+   {
+    "true": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "pred": "Corn_(maize)___Northern_Leaf_Blight",
+    "count": 3
+   },
+   {
+    "true": "Corn_(maize)___Common_rust_",
+    "pred": "Corn_(maize)___Northern_Leaf_Blight",
+    "count": 3
+   },
+   {
+    "true": "Tomato___Bacterial_spot",
+    "pred": "Corn_(maize)___Northern_Leaf_Blight",
+    "count": 2
+   }
+  ]
+ }
+}

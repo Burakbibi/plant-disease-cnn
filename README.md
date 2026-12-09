@@ -10,17 +10,23 @@ Laboratuvar fotoğraflarıyla (PlantVillage) eğitilen modelin **gerçek ortam**
 
 ## Sonuçlar
 
-| Model | PlantVillage test (lab) Accuracy / F1 | PlantDoc test (gerçek ortam) Accuracy / F1 |
+| Model | PlantVillage test (laboratuvar) Accuracy / F1 | PlantDoc test (gerçek ortam) Accuracy / F1 |
 |---|---|---|
-| Temel CNN (BatchNorm/Dropout/augmentation yok) | 0,977 / 0,969 | 0,099 / 0,093 |
-| Geliştirilmiş CNN (+ BatchNorm, Dropout, veri artırma) | **0,982 / 0,977** | 0,153 / 0,144 |
-| **Geliştirilmiş CNN + PlantDoc eğitim verisi** (demodaki model) | 0,981 / 0,975 | **0,455 / 0,444** |
+| E0 Temel CNN (BatchNorm/Dropout/artırma yok) | 0,977 / 0,969 | 0,099 / 0,093 |
+| E1 + BatchNorm, Dropout, veri artırma | **0,982 / 0,977** | 0,153 / 0,144 |
+| E2 + PlantDoc eğitim verisi | 0,981 / 0,975 | 0,455 / 0,444 |
+| **E3 + gerçekçi arka plan ve yaprak kırpıntıları (demodaki model)** | 0,971 / 0,964 | **0,577 / 0,564** |
 
 F1 = macro F1. PlantVillage testi 10.651 görüntü (38 sınıf), PlantDoc testi 222 görüntü (27 sınıf).
-Laboratuvar fotoğraflarında %98 doğruluk gerçek ortama taşınmıyor; az sayıda gerçek fotoğrafı eğitime eklemek PlantDoc doğruluğunu ~3 katına çıkarıyor.
+%95 bootstrap güven aralıkları: nihai modelin PlantDoc doğruluğu **[0,505 – 0,644]**, PlantVillage doğruluğu [0,968 – 0,974]
+(`outputs/results/confidence_intervals.json`). Gerçek ortam doğruluğunu "yaklaşık %50-64" olarak okumak doğrudur.
+
+Laboratuvardaki %98 başarı gerçek ortama taşınmıyor (%15). Az sayıda gerçek fotoğraf eklemek (%45) ve laboratuvar yapraklarını
+gerçek arka planlara yerleştirmek (%58) bu farkı büyük ölçüde kapatıyor; bunun bedeli laboratuvarda yaklaşık 1 puanlık kayıp.
+Nihai model test kümesine bakılmadan, PlantDoc **doğrulama** F1'ine göre seçildi.
 Ayrıntılar: [rapor (PDF)](report/rapor.pdf) · grafikler `outputs/figures/` · tüm metrikler `outputs/results/metrics.json`.
 
-<p align="center"><img src="outputs/figures/fig_gradcam_pd.png" width="850"><br><em>Grad-CAM: modelin gerçek ortam fotoğraflarında nereye baktığı (üst: yalnız laboratuvar verisi, alt: + PlantDoc).</em></p>
+<p align="center"><img src="outputs/figures/fig_gradcam_pd.png" width="850"><br><em>Grad-CAM: modelin gerçek ortam fotoğraflarında nereye baktığı (üst: yalnız laboratuvar verisi, alt: nihai model).</em></p>
 
 ## Demo: modeli kendiniz deneyin
 
@@ -31,7 +37,7 @@ Ayrıntılar: [rapor (PDF)](report/rapor.pdf) · grafikler `outputs/figures/` ·
 Yerelde: `pip install -r requirements.txt` → `python app.py` → tarayıcıda `http://127.0.0.1:7860`.
 
 > Model yalnızca 38 sınıfı tanır. Listede olmayan bir bitki veya yaprak dışı bir fotoğraf verilirse yine de bu sınıflardan birini seçer.
-> Sade arka planlı tek yaprak fotoğraflarında güçlüdür; karmaşık arka planlı tarla fotoğraflarında doğruluk belirgin şekilde düşer (aşağıya bakın).
+> Sade arka planlı tek yaprak fotoğraflarında güçlüdür; karmaşık arka planlı tarla fotoğraflarında doğruluk daha düşüktür (~%50-64, yukarıya bakın).
 
 ## Proje yapısı
 
@@ -44,7 +50,10 @@ src/
   model.py           PlantCNN (sıfırdan, 5 evrişim bloğu)
   train.py           eğitim döngüsü (AdamW, ReduceLROnPlateau, erken durdurma)
   evaluate.py        metrikler, karışıklık matrisi, Grad-CAM
-  run_experiments.py üç deney: temel CNN, geliştirilmiş CNN, + PlantDoc
+  run_experiments.py dört deney: temel CNN → geliştirilmiş CNN → + PlantDoc → + gerçekçi arka plan
+  synth.py           E3 için yaprak maskeleri, PlantDoc yaprak kırpıntıları ve arka plan parçaları
+  run_e3.py          E3 eğitim verisi (arka plan kompoziti) ve tek başına E3 eğitimi
+  uncertainty.py     bootstrap %95 güven aralıkları
 app.py               Gradio demo arayüzü
 notebooks/           plant_disease.ipynb (tüm hat), demo.ipynb (deneme arayüzü)
 models/              paylaşılan nihai model (plant_cnn.pt) ve sınıf listesi
@@ -58,9 +67,11 @@ report/              proje raporu (PDF / Word)
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt          # GPU için PyTorch'u pytorch.org'daki komutla kurun
-python -m src.prepare                    # indirme (~3,2 GB) + kalite kontrolü + önbellek
+python -m src.prepare                    # indirme (~3 GB) + kalite kontrolü + önbellek
 python -m src.eda                        # veri keşfi görselleri
-python -m src.run_experiments            # üç modelin eğitimi ve değerlendirmesi
+python -m src.synth                      # E3 verisi (PlantDoc kutu etiketli sürüm ~1 GB indirilir)
+python -m src.run_experiments            # dört modelin eğitimi ve değerlendirmesi (~1,5 saat, RTX 4070)
+python -m src.uncertainty                # güven aralıkları
 ```
 
 Hızlı deneme (her sınıftan 40 görüntü, 2 epoch; asıl sonuçların üzerine yazmaz):
@@ -73,7 +84,7 @@ python -m src.prepare --subset 40 && python -m src.eda && python -m src.run_expe
 ## Veri ve atıflar
 
 - **PlantVillage**: Hughes, D. P. & Salathé, M. (2015). *An open access repository of images on plant health to enable the development of mobile disease diagnostics.* arXiv:1511.08060. Mohanty, S. P., Hughes, D. P. & Salathé, M. (2016). *Using Deep Learning for Image-Based Plant Disease Detection.* Frontiers in Plant Science 7:1419. Lisans: CC BY-SA 3.0. Kaynak: <https://github.com/spMohanty/PlantVillage-Dataset> (yaprak gruplu resmi bölme, Hugging Face `mohanty/PlantVillage`).
-- **PlantDoc**: Singh, D. vd. (2020). *PlantDoc: A Dataset for Visual Plant Disease Detection.* CoDS-COMAD 2020. Lisans: CC BY 4.0. Kaynak: <https://github.com/pratikkayal/PlantDoc-Dataset>.
+- **PlantDoc**: Singh, D. vd. (2020). *PlantDoc: A Dataset for Visual Plant Disease Detection.* CoDS-COMAD 2020. Lisans: CC BY 4.0. Kaynak: <https://github.com/pratikkayal/PlantDoc-Dataset> (sınıflandırma) ve <https://github.com/pratikkayal/PlantDoc-Object-Detection-Dataset> (kutu etiketleri, E3).
   PlantDoc görüntüleri internetten toplanmıştır ve bir kısmı üçüncü kişilere ait filigran/telif işaretleri taşır; bu depoda yeniden dağıtılmaz. Grafiklerdeki küçük PlantDoc görselleri yalnızca hata analizi amacıyla gösterilmiştir, hakları sahiplerine aittir.
 
 Bu bir eğitim projesidir; gerçek tarımsal teşhis için uzman görüşü gerekir.

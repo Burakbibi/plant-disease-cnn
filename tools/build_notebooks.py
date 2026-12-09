@@ -39,7 +39,7 @@ Veri: **PlantVillage** (laboratuvar, ~54 bin görüntü) ve **PlantDoc** (gerçe
 **Çalıştırma modu** (aşağıdaki hücrede `MODE`):
 - `"results"`: Eğitim yapmadan depodaki kayıtlı sonuçları gösterir (varsayılan, saniyeler sürer).
 - `"smoke"`: Tüm hattı küçük bir alt kümede uçtan uca çalıştırır (Colab'de ~15 dk, çoğu veri indirme). Kodun çalıştığını doğrulamak içindir; skorlar anlamlı değildir.
-- `"full"`: Tam eğitim (GPU gerekir; RTX 4070 Laptop'ta toplam ~1 saat).
+- `"full"`: Tam eğitim, dört model (GPU gerekir; RTX 4070 Laptop'ta toplam ~1,5 saat, ek ~1 GB indirme).
 
 Kodun ayrıntıları `src/` klasöründedir; bu notebook adımları sırayla çağırır."""),
     code('MODE = "results"   # "results" | "smoke" | "full"'),
@@ -92,12 +92,13 @@ for f in ["fig_eda_sinif_dagilimi.png", "fig_eda_ornekler.png", "fig_eda_boyut_r
 | Yeniden boyutlandırma | 128×128 (bicubic) |
 | Normalizasyon / scaling | Pikseller /255 → [0,1], ardından PlantVillage eğitim kümesinin kanal ortalaması/std'si ile standardizasyon |
 | Veri artırma | Yalnızca eğitimde: rastgele kırpma, yatay/dikey çevirme, ±20° döndürme, parlaklık/kontrast/doygunluk |
+| Gerçekçi arka plan (yalnız E3) | PlantVillage yaprakları (arka planı silinmiş sürümden maske) eğitimde %60 olasılıkla gerçek arka plan parçalarına yapıştırılır; arka planlar ve 6.373 yaprak kırpıntısı PlantDoc kutu etiketli sürümünden, yalnızca bizim eğitim kümemizle eşleşen fotoğraflardan alınır (`src/synth.py`) |
 | Veri bölme | PlantVillage hazır train/test bölmesi (yaprak gruplu) + train'den yaprak gruplu %10 doğrulama (aynı yaprak ve aynı dosya adının kopyaları aynı tarafta); PlantDoc train'den katmanlı %15 doğrulama |"""),
     md("## 4. Model\nBeş evrişim bloğu (her blokta 2×[Conv3×3 → BatchNorm → ReLU] + MaxPool), global ortalama havuzlama, Dropout'lu iki katmanlı sınıflandırıcı."),
     code('''from src.model import PlantCNN, count_params
 m = PlantCNN(num_classes=38)
 print(m); print(f"Eğitilebilir parametre: {count_params(m):,}")'''),
-    md("## 5. Eğitim\nAdamW (lr=1e-3, weight decay=1e-4), batch size 128, en fazla 30 epoch, ReduceLROnPlateau, doğrulama kaybında 5 epoch erken durdurma, en iyi ağırlıklar geri yüklenir."),
+    md("## 5. Eğitim\nDört deney: **E0** temel CNN (BatchNorm/Dropout/artırma yok) → **E1** + BatchNorm, Dropout, veri artırma → **E2** + PlantDoc eğitim verisi → **E3 (nihai)** + gerçekçi arka plan ve PlantDoc yaprak kırpıntıları. Nihai model PlantDoc **doğrulama** F1'ine göre seçilir.\n\nAdamW (lr=1e-3, weight decay=1e-4), batch size 128, en fazla 30 epoch, ReduceLROnPlateau, doğrulama kaybında 5 epoch erken durdurma, en iyi ağırlıklar geri yüklenir."),
     code('''if MODE != "results":
     from src import run_experiments
     run_experiments.run(epochs=2 if SMOKE else 30, workers=WORKERS, smoke=SMOKE)
@@ -111,8 +112,20 @@ for n, r in metrics.items():
     if "restricted_to_pd_classes" in r["pd_test"]:
         x = r["pd_test"]["restricted_to_pd_classes"]
         print(f"{n}: PlantDoc'ta yalnızca PlantDoc sınıfları arasından seçim -> acc {x['accuracy']:.4f}, F1 {x['f1_macro']:.4f}")'''),
-    code('''for f in ["fig_cm_E1_gelistirilmis_pv_test.png", "fig_sinif_f1_pv.png",
-          "fig_cm_E1_gelistirilmis_pd_test.png", "fig_cm_E2_plantdoc_pd_test.png", "fig_sinif_f1_pd.png"]:
+    md("**Belirsizlik:** test görüntüleri 2.000 kez yeniden örneklenerek (bootstrap) %95 güven aralıkları ve modeller arası eşleştirilmiş farklar hesaplanır (`src/uncertainty.py`). PlantDoc testi yalnızca 222 görüntü olduğu için aralıklar geniştir."),
+    code('''if MODE != "results":
+    from src import uncertainty
+    uncertainty.main()
+ci = json.loads((C.RES_DIR / "confidence_intervals.json").read_text())
+rows = [{"Model": n, "Küme": s, "Accuracy": f"{v['acc']:.3f} [{v['acc_ci95'][0]:.3f}–{v['acc_ci95'][1]:.3f}]",
+         "Macro F1": f"{v['f1_macro']:.3f} [{v['f1_ci95'][0]:.3f}–{v['f1_ci95'][1]:.3f}]"}
+        for n, d in ci["models"].items() for s, v in d.items()]
+display(pd.DataFrame(rows))
+for k, v in ci["paired"].items():
+    print(f"{k}: fark acc {100*v['d_acc']:+.1f} puan [{100*v['d_acc_ci95'][0]:+.1f}, {100*v['d_acc_ci95'][1]:+.1f}]")'''),
+    code('''final = "E3_gercekci" if "E3_gercekci" in metrics else "E2_plantdoc"
+for f in [f"fig_cm_{final}_pv_test.png", "fig_sinif_f1_pv.png",
+          "fig_cm_E1_gelistirilmis_pd_test.png", f"fig_cm_{final}_pd_test.png", "fig_sinif_f1_pd.png"]:
     show(f)'''),
     md("## 7. Hata analizi"),
     code('''for n, r in metrics.items():
@@ -120,7 +133,8 @@ for n, r in metrics.items():
         print(f"\\n{n} / {s} – en sık karışan sınıf çiftleri:")
         for c in r[s]["top_confusions"][:5]:
             print(f"   {c['count']:4d}  {c['true']}  ->  {c['pred']}")
-for f in ["fig_hatalar_E1_gelistirilmis_pv_test.png", "fig_hatalar_E1_gelistirilmis_pd_test.png", "fig_gradcam_pd.png"]:
+for f in [f"fig_hatalar_{final}_pv_test.png", "fig_hatalar_E1_gelistirilmis_pd_test.png",
+          f"fig_hatalar_{final}_pd_test.png", "fig_gradcam_pd.png"]:
     show(f)'''),
     md("## 8. Demo modeli ile tek görüntü tahmini\nPaylaşılan model `models/plant_cnn.pt`. Etkileşimli arayüz için `notebooks/demo.ipynb`."),
     code('''from app import predict
@@ -152,8 +166,8 @@ demo.cells = [
 
 Model, eğitimde görmediği fotoğraflarla test edilebilir. Yalnızca 14 bitki türüne ait 38 sınıfı tanır."""),
     code(SETUP),
-    code('''from app import build_demo
-build_demo().launch(share=IN_COLAB, debug=False)'''),
+    code('''from app import launch_demo
+launch_demo(share=IN_COLAB, debug=False)'''),
 ]
 demo.metadata = {"kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"},
                  "language_info": {"name": "python"}, "colab": {"provenance": []}}

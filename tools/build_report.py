@@ -77,7 +77,11 @@ def add_table(doc, rows):
     # sütun genişliği içerik uzunluğuyla orantılı (uzun açıklama sütunu geniş, kısa sayı sütunları dar)
     import re as _re
     plain = lambda v: _re.sub(r"\[(.*?)\]\(.*?\)|[*`]", lambda m: m.group(1) or "", v.strip())
-    w = [min(max(len(plain(r[j])) for r in [header] + body if j < len(r)), 70) ** 0.7 + 2 for j in range(len(header))]
+    # ağırlık: sütundaki ortalama ve en uzun hücre uzunluğunun karışımı (uzun açıklama sütunları geniş olur)
+    def _w(j):
+        ls = [len(plain(r[j])) for r in [header] + body if j < len(r)]
+        return min(0.5 * max(ls) + 0.5 * sum(ls) / len(ls), 90) + 4
+    w = [_w(j) for j in range(len(header))]
     total = Cm(17.0)
     t.autofit = False
     tblPr = t._tbl.tblPr; lay = OxmlElement("w:tblLayout"); lay.set(qn("w:type"), "fixed"); tblPr.append(lay)

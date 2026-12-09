@@ -11,3 +11,4 @@ pillow
 tqdm
 imagehash
 gradio>=4.0
+scipy>=1.10

@@ -17,6 +17,7 @@ MODEL_DIR = ROOT / "models"                  # demo için paylaşılan nihai mod
 
 PV_HF_BASE = "https://huggingface.co/datasets/mohanty/PlantVillage/resolve/main"
 PD_ZIP = "https://codeload.github.com/pratikkayal/PlantDoc-Dataset/zip/refs/heads/master"
+PD_DET_ZIP = "https://codeload.github.com/pratikkayal/PlantDoc-Object-Detection-Dataset/zip/refs/heads/master"
 
 IMG_SIZE = 128
 SEED = 42

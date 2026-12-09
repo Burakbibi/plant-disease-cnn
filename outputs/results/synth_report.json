@@ -1,0 +1,5 @@
+{
+ "masks": {"pv_train": 39228, "mask_ok": 39212, "mask_rate": 0.9996},
+ "pd_boxes": {"det_images": 2596, "matched_train": 1875, "rejected_leak": 703, "unmatched": 18, "crops": 6373,
+              "crops_label_mismatch": 45, "crops_unknown_label": 11, "crops_small": 466, "bgs": 2009}
+}

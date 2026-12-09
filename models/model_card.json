@@ -1,13 +1,14 @@
 {
- "experiment": "E2_plantdoc",
- "label": "Geliştirilmiş CNN + PlantDoc",
+ "experiment": "E3_gercekci",
+ "label": "Gerçekçi arka planlı CNN (nihai)",
  "img_size": 128,
  "pv_test": {
-  "accuracy": 0.9809407567364566,
-  "f1_macro": 0.9749755955232883
+  "accuracy": 0.9708008637686603,
+  "f1_macro": 0.9638294608267816
  },
  "pd_test": {
-  "accuracy": 0.45495495495495497,
-  "f1_macro": 0.44347281437236713
- }
+  "accuracy": 0.5765765765765766,
+  "f1_macro": 0.5639103276298353
+ },
+ "selected_by": "PlantDoc doğrulama macro F1"
 }

@@ -1,0 +1,36 @@
+=== E3_gercekci (Geliştirilmiş CNN + PlantDoc + gerçekçi arka plan) | parametre: 1,949,958 | train 68032 (PD kırpıntı 6373 x3) | val 4696 | seed 42
+[E3_gercekci] epoch 01 | train loss 2.8276 acc 0.2364 | val loss 1.9849 acc 0.4466 | lr 1.0e-03 | 66s
+[E3_gercekci] epoch 02 | train loss 2.0205 acc 0.4069 | val loss 1.5701 acc 0.4947 | lr 1.0e-03 | 43s
+[E3_gercekci] epoch 03 | train loss 1.6221 acc 0.5142 | val loss 1.2921 acc 0.6071 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 04 | train loss 1.3508 acc 0.5905 | val loss 0.7090 acc 0.7677 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 05 | train loss 1.1800 acc 0.6375 | val loss 0.8019 acc 0.7513 | lr 1.0e-03 | 43s
+[E3_gercekci] epoch 06 | train loss 1.0505 acc 0.6731 | val loss 0.5603 acc 0.8235 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 07 | train loss 0.9572 acc 0.7029 | val loss 0.5324 acc 0.8388 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 08 | train loss 0.8783 acc 0.7261 | val loss 1.0067 acc 0.7404 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 09 | train loss 0.8079 acc 0.7459 | val loss 0.5032 acc 0.8414 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 10 | train loss 0.7490 acc 0.7649 | val loss 0.4306 acc 0.8671 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 11 | train loss 0.6974 acc 0.7801 | val loss 0.4382 acc 0.8658 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 12 | train loss 0.6429 acc 0.7973 | val loss 0.4008 acc 0.8848 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 13 | train loss 0.6045 acc 0.8081 | val loss 0.4007 acc 0.8807 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 14 | train loss 0.5677 acc 0.8208 | val loss 0.3747 acc 0.8993 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 15 | train loss 0.5301 acc 0.8309 | val loss 0.3391 acc 0.9076 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 16 | train loss 0.5010 acc 0.8393 | val loss 0.4811 acc 0.8727 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 17 | train loss 0.4725 acc 0.8503 | val loss 0.3715 acc 0.9044 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 18 | train loss 0.4387 acc 0.8613 | val loss 0.5131 acc 0.8776 | lr 1.0e-03 | 44s
+[E3_gercekci] epoch 19 | train loss 0.3241 acc 0.8969 | val loss 0.3064 acc 0.9197 | lr 3.0e-04 | 44s
+[E3_gercekci] epoch 20 | train loss 0.2902 acc 0.9078 | val loss 0.3035 acc 0.9214 | lr 3.0e-04 | 44s
+[E3_gercekci] epoch 21 | train loss 0.2756 acc 0.9114 | val loss 0.3421 acc 0.9155 | lr 3.0e-04 | 44s
+[E3_gercekci] epoch 22 | train loss 0.2635 acc 0.9163 | val loss 0.3126 acc 0.9233 | lr 3.0e-04 | 44s
+[E3_gercekci] epoch 23 | train loss 0.2543 acc 0.9189 | val loss 0.3286 acc 0.9163 | lr 3.0e-04 | 44s
+[E3_gercekci] epoch 24 | train loss 0.2197 acc 0.9305 | val loss 0.2746 acc 0.9302 | lr 9.0e-05 | 44s
+[E3_gercekci] epoch 25 | train loss 0.2085 acc 0.9339 | val loss 0.2857 acc 0.9293 | lr 9.0e-05 | 44s
+[E3_gercekci] epoch 26 | train loss 0.2062 acc 0.9341 | val loss 0.2799 acc 0.9316 | lr 9.0e-05 | 44s
+[E3_gercekci] epoch 27 | train loss 0.1987 acc 0.9367 | val loss 0.2857 acc 0.9299 | lr 9.0e-05 | 44s
+[E3_gercekci] epoch 28 | train loss 0.1889 acc 0.9403 | val loss 0.2819 acc 0.9312 | lr 2.7e-05 | 44s
+[E3_gercekci] epoch 29 | train loss 0.1871 acc 0.9406 | val loss 0.2803 acc 0.9306 | lr 2.7e-05 | 44s
+[E3_gercekci] erken durdurma: 5 epoch boyunca doğrulama kaybı iyileşmedi.
+[E3_gercekci] en iyi epoch: 24 (val loss 0.2746)
+[E3_gercekci] pv_test: acc 0.9708 | P 0.9643 | R 0.9654 | F1 0.9638
+[E3_gercekci] pd_test: acc 0.5766 | P 0.6111 | R 0.5617 | F1 0.5639
+[E3_gercekci] pv_val: acc 0.9603 | P 0.9529 | R 0.9490 | F1 0.9491
+[E3_gercekci] pd_val: acc 0.5468 | P 0.5337 | R 0.5144 | F1 0.5136
