@@ -1,0 +1,24 @@
+[E3_gercekci] pk_test (hiç görmediği veri): acc 0.2198 | F1 0.2732
+=== E4_pakistan (E3 + Pakistan domates tarla fotoğrafları) | parametre: 1,949,958 | train 69897 (Pakistan 373 x5) | val 4696 | seed 42
+[E4_pakistan] epoch 01 | train loss 2.8360 acc 0.2305 | val loss 1.8037 acc 0.4500 | lr 1.0e-03 | 74s
+[E4_pakistan] epoch 02 | train loss 2.0449 acc 0.4023 | val loss 1.4830 acc 0.5613 | lr 1.0e-03 | 45s
+[E4_pakistan] epoch 03 | train loss 1.6359 acc 0.5092 | val loss 1.2387 acc 0.6325 | lr 1.0e-03 | 45s
+[E4_pakistan] epoch 04 | train loss 1.3859 acc 0.5799 | val loss 0.9962 acc 0.7070 | lr 1.0e-03 | 45s
+[E4_pakistan] epoch 05 | train loss 1.1943 acc 0.6335 | val loss 0.7234 acc 0.7783 | lr 1.0e-03 | 45s
+[E4_pakistan] epoch 06 | train loss 1.0731 acc 0.6715 | val loss 0.6966 acc 0.7856 | lr 1.0e-03 | 45s
+[E4_pakistan] epoch 07 | train loss 0.9679 acc 0.7013 | val loss 0.5620 acc 0.8260 | lr 1.0e-03 | 45s
+[E4_pakistan] epoch 08 | train loss 0.8842 acc 0.7253 | val loss 0.5331 acc 0.8418 | lr 1.0e-03 | 45s
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 64 leaked semaphore objects to clean up at shutdown: {'/loky-60533-377q87s1', '/loky-60533-1fdkykp1', '/loky-60533-ps_7kptk', '/loky-60533-n_wewtwl', '/loky-60533-__iels2u', '/loky-60533-cg4jpean', '/loky-60533-mkr7ozex', '/loky-60533-4adssva9', '/loky-60533-2wgxlqts', '/loky-60533-o6797tmg', '/loky-60533-nlsmsmuk', '/loky-60533-5aiikxa7', '/loky-60533-c_nrwvyj', '/loky-60533-774j7x1b', '/loky-60533-zq3d8bo4', '/loky-60533-yh1ch7z1', '/loky-60533-d2mvki26', '/loky-60533-vk8pznf7', '/loky-60533-_ymwd12m', '/loky-60533-52osefow', '/loky-60533-k9utxmuu', '/loky-60533-4ywnt495', '/loky-60533-wysao4ga', '/loky-60533-oxoulpws', '/loky-60533-4c723by7', '/loky-60533-g8pdgiej', '/loky-60533-giin4xy7', '/loky-60533-ebc5sg3g', '/loky-60533-wnrtg3vs', '/loky-60533-ghjeiv0u', '/loky-60533-scdkwc4s', '/loky-60533-hocg0qse', '/loky-60533-baldrhdc', '/loky-60533-p0t5vywx', '/loky-60533-i32wg6r0', '/loky-60533-pm_arizr', '/loky-60533-awzx0_tj', '/loky-60533-dz3y40as', '/loky-60533-b_m1c0x9', '/loky-60533-4em4xbhq', '/loky-60533-qsy5tyhy', '/loky-60533-8ibxitu7', '/loky-60533-d621dc63', '/loky-60533-o7v7med1', '/loky-60533-mvm8uq67', '/loky-60533-fgwtetoa', '/loky-60533-mn6qjciy', '/loky-60533-653satnc', '/loky-60533-hps6wz3t', '/loky-60533-4wyzby5h', '/loky-60533-sbst37i4', '/loky-60533-yjvdsx62', '/loky-60533-7o3eyx7s', '/loky-60533-mcr9rn9w', '/loky-60533-udan_hj2', '/loky-60533-x21pfbh5', '/loky-60533-izcvbt6j', '/loky-60533-by7879l2', '/loky-60533-rnb535it', '/loky-60533-lmp1en_u', '/loky-60533-19wj2nq8', '/loky-60533-7kr4d6sk', '/loky-60533-00y0vjvb', '/loky-60533-lmt3_sgn'}
+  warnings.warn(
+r 9.0e-05 | 45s
+[E4_pakistan] epoch 26 | train loss 0.2957 acc 0.9049 | val loss 0.2881 acc 0.9242 | lr 2.7e-05 | 45s
+[E4_pakistan] epoch 27 | train loss 0.2913 acc 0.9076 | val loss 0.3011 acc 0.9218 | lr 2.7e-05 | 45s
+[E4_pakistan] epoch 28 | train loss 0.2864 acc 0.9088 | val loss 0.3027 acc 0.9189 | lr 2.7e-05 | 45s
+[E4_pakistan] epoch 29 | train loss 0.2864 acc 0.9082 | val loss 0.3043 acc 0.9210 | lr 2.7e-05 | 45s
+[E4_pakistan] epoch 30 | train loss 0.2813 acc 0.9089 | val loss 0.3061 acc 0.9221 | lr 8.1e-06 | 45s
+[E4_pakistan] en iyi epoch: 26 (val loss 0.2881)
+[E4_pakistan] pv_test: acc 0.9659 | P 0.9600 | R 0.9528 | F1 0.9550
+[E4_pakistan] pd_test: acc 0.5631 | P 0.6119 | R 0.5599 | F1 0.5540
+[E4_pakistan] pv_val: acc 0.9520 | P 0.9487 | R 0.9284 | F1 0.9351
+[E4_pakistan] pd_val: acc 0.5702 | P 0.5772 | R 0.5420 | F1 0.5398
+[E4_pakistan] pk_test: acc 0.7363 | P 0.7559 | R 0.6119 | F1 0.6602

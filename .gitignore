@@ -15,3 +15,5 @@ flagged/
 # Kurum yönergesi ve iç plan (paylaşılmaz)
 documents/
 outputs/results/e3/logits_e3.npz
+backups/
+outputs/results/e4/logits_e4.npz

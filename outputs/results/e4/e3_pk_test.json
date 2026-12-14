@@ -1,0 +1,100 @@
+{
+ "n": 91,
+ "n_classes_present": 6,
+ "accuracy": 0.21978021978021978,
+ "top3_accuracy": 0.5164835164835165,
+ "precision_macro": 0.5625,
+ "recall_macro": 0.19981216101905755,
+ "f1_macro": 0.27317073170731704,
+ "f1_weighted": 0.30669763840495545,
+ "per_class": {
+  "Tomato___Early_blight": {
+   "precision": 0.25,
+   "recall": 0.07142857142857142,
+   "f1": 0.1111111111111111,
+   "support": 14
+  },
+  "Tomato___Late_blight": {
+   "precision": 0.5,
+   "recall": 0.14285714285714285,
+   "f1": 0.2222222222222222,
+   "support": 7
+  },
+  "Tomato___Leaf_Mold": {
+   "precision": 0.75,
+   "recall": 0.3103448275862069,
+   "f1": 0.43902439024390244,
+   "support": 29
+  },
+  "Tomato___Septoria_leaf_spot": {
+   "precision": 0.875,
+   "recall": 0.5833333333333334,
+   "f1": 0.7,
+   "support": 12
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "support": 7
+  },
+  "Tomato___healthy": {
+   "precision": 1.0,
+   "recall": 0.09090909090909091,
+   "f1": 0.16666666666666666,
+   "support": 22
+  }
+ },
+ "top_confusions": [
+  {
+   "true": "Tomato___healthy",
+   "pred": "Potato___Late_blight",
+   "count": 11
+  },
+  {
+   "true": "Tomato___Leaf_Mold",
+   "pred": "Apple___Cedar_apple_rust",
+   "count": 7
+  },
+  {
+   "true": "Tomato___Leaf_Mold",
+   "pred": "Tomato___Bacterial_spot",
+   "count": 6
+  },
+  {
+   "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+   "pred": "Pepper,_bell___healthy",
+   "count": 5
+  },
+  {
+   "true": "Tomato___healthy",
+   "pred": "Pepper,_bell___healthy",
+   "count": 4
+  },
+  {
+   "true": "Tomato___healthy",
+   "pred": "Soybean___healthy",
+   "count": 4
+  },
+  {
+   "true": "Tomato___Leaf_Mold",
+   "pred": "Tomato___Early_blight",
+   "count": 2
+  },
+  {
+   "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+   "pred": "Potato___Late_blight",
+   "count": 2
+  },
+  {
+   "true": "Tomato___Late_blight",
+   "pred": "Pepper,_bell___healthy",
+   "count": 2
+  },
+  {
+   "true": "Tomato___Early_blight",
+   "pred": "Tomato___Leaf_Mold",
+   "count": 2
+  }
+ ]
+}

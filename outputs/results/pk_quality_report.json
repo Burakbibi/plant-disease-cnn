@@ -1,0 +1,45 @@
+{
+ "toplam": 830,
+ "pd_val_test_min_hamming_hist": {
+  "<=4": 64,
+  "<=10": 66
+ },
+ "pv_min_hamming_hist": {
+  "<=4": 0,
+  "<=8": 0
+ },
+ "plantdoc_kopyasi": {
+  "invariant_phash": 227,
+  "oznitelik_benzerligi": 242,
+  "dosya_adi": 200,
+  "toplam": 249
+ },
+ "yakin_kopya_cifti": 116,
+ "en_buyuk_grup": 30,
+ "celiskili_kopya_cifti": 0,
+ "cikarilan": {
+  "plantdoc_kopyasi": 250,
+  "pd_val_test_benzeri": 66,
+  "birebir_kopya": 36,
+  "celiskili_etiket": 12,
+  "celiskili_yakin_kopya": 2
+ },
+ "son_dagilim": {
+  "test": {
+   "Tomato___Early_blight": 14,
+   "Tomato___Late_blight": 7,
+   "Tomato___Leaf_Mold": 29,
+   "Tomato___Septoria_leaf_spot": 12,
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 7,
+   "Tomato___healthy": 22
+  },
+  "train": {
+   "Tomato___Early_blight": 60,
+   "Tomato___Late_blight": 29,
+   "Tomato___Leaf_Mold": 119,
+   "Tomato___Septoria_leaf_spot": 49,
+   "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 24,
+   "Tomato___healthy": 92
+  }
+ }
+}

@@ -24,6 +24,12 @@ F1 = macro F1. PlantVillage testi 10.651 görüntü (38 sınıf), PlantDoc testi
 Laboratuvardaki %98 başarı gerçek ortama taşınmıyor (%15). Az sayıda gerçek fotoğraf eklemek (%45) ve laboratuvar yapraklarını
 gerçek arka planlara yerleştirmek (%58) bu farkı büyük ölçüde kapatıyor; bunun bedeli laboratuvarda yaklaşık 1 puanlık kayıp.
 Nihai model test kümesine bakılmadan, PlantDoc **doğrulama** F1'ine göre seçildi.
+**Ek deney (E4):** Nihai model, hiç görmediği bir kaynaktan (Pakistan domates tarla fotoğrafları) 91 test fotoğrafında yalnızca
+%22,0 doğru; yani gerçek ortam başarısı her tarlaya genellenmiyor. O kaynaktan 373 fotoğrafla yeniden eğitilen E4 orada %73,6'ya
+çıktı, ancak PlantDoc doğrulamasında anlamlı fark yaratmadı (F1 +2,6 [−2,0; +7,0] puan) ve laboratuvar doğruluğunu düşürdü
+(−0,5 [−0,8; −0,2]); bu yüzden demodaki model E3 olarak kaldı (`outputs/results/e4/compare_e3_e4.json`).
+Veri setinin 830 özgün fotoğrafından 250'si PlantDoc kopyası çıktığı için ayıklandı (`outputs/results/pk_quality_report.json`).
+
 Ayrıntılar: [rapor (PDF)](report/rapor.pdf) · grafikler `outputs/figures/` · tüm metrikler `outputs/results/metrics.json`.
 
 <p align="center"><img src="outputs/figures/fig_gradcam_pd.png" width="850"><br><em>Grad-CAM: modelin gerçek ortam fotoğraflarında nereye baktığı (üst: yalnız laboratuvar verisi, alt: nihai model).</em></p>
@@ -54,6 +60,8 @@ src/
   synth.py           E3 için yaprak maskeleri, PlantDoc yaprak kırpıntıları ve arka plan parçaları
   run_e3.py          E3 eğitim verisi (arka plan kompoziti) ve tek başına E3 eğitimi
   uncertainty.py     bootstrap %95 güven aralıkları
+  extra_pk.py        ek deney E4: Pakistan domates verisinin temizliği (kopya/sızıntı kontrolü) ve bölünmesi
+  run_e4.py          ek deney E4: E3 + Pakistan fotoğraflarıyla eğitim (demodaki modele dokunmaz)
 app.py               Gradio demo arayüzü
 notebooks/           plant_disease.ipynb (tüm hat), demo.ipynb (deneme arayüzü)
 models/              paylaşılan nihai model (plant_cnn.pt) ve sınıf listesi
@@ -74,6 +82,13 @@ python -m src.run_experiments            # dört modelin eğitimi ve değerlendi
 python -m src.uncertainty                # güven aralıkları
 ```
 
+Ek deney E4 (isteğe bağlı): Pakistan veri setinin zip'i Mendeley'de tarayıcı doğrulaması istediği için elle indirilir
+(<https://data.mendeley.com/datasets/3mbnb82mxd/2>, `data/raw/pk_dl/pakistan.zip` olarak kaydedin):
+
+```bash
+python -m src.extra_pk && python -m src.run_e4 && python -m tools.compare_e4
+```
+
 Hızlı deneme (her sınıftan 40 görüntü, 2 epoch; asıl sonuçların üzerine yazmaz):
 
 ```bash
@@ -85,6 +100,7 @@ python -m src.prepare --subset 40 && python -m src.eda && python -m src.run_expe
 
 - **PlantVillage**: Hughes, D. P. & Salathé, M. (2015). *An open access repository of images on plant health to enable the development of mobile disease diagnostics.* arXiv:1511.08060. Mohanty, S. P., Hughes, D. P. & Salathé, M. (2016). *Using Deep Learning for Image-Based Plant Disease Detection.* Frontiers in Plant Science 7:1419. Lisans: CC BY-SA 3.0. Kaynak: <https://github.com/spMohanty/PlantVillage-Dataset> (yaprak gruplu resmi bölme, Hugging Face `mohanty/PlantVillage`).
 - **PlantDoc**: Singh, D. vd. (2020). *PlantDoc: A Dataset for Visual Plant Disease Detection.* CoDS-COMAD 2020. Lisans: CC BY 4.0. Kaynak: <https://github.com/pratikkayal/PlantDoc-Dataset> (sınıflandırma) ve <https://github.com/pratikkayal/PlantDoc-Object-Detection-Dataset> (kutu etiketleri, E3).
+- **Pakistan domates veri seti (yalnızca ek deney E4)**: *Tomato Leaf Disease Classification Dataset in Pakistan*, Mendeley Data, <https://data.mendeley.com/datasets/3mbnb82mxd/2>. Lisans: CC BY 4.0. Yalnızca "Dataset (raw)" klasöründeki özgün fotoğraflar kullanıldı.
   PlantDoc görüntüleri internetten toplanmıştır ve bir kısmı üçüncü kişilere ait filigran/telif işaretleri taşır; bu depoda yeniden dağıtılmaz. Grafiklerdeki küçük PlantDoc görselleri yalnızca hata analizi amacıyla gösterilmiştir, hakları sahiplerine aittir.
 
 Bu bir eğitim projesidir; gerçek tarımsal teşhis için uzman görüşü gerekir.
